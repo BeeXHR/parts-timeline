@@ -33,7 +33,10 @@
     },
     {
       "partName": "[UPGRADE] 2-10043-R11 Battery Housing Assembly",
-      "mainRange": null,
+      "mainRange": {
+        "start": "2026-12-17",
+        "end": "2026-12-18"
+      },
       "segments": [
         {
           "label": "Full BOM Handover",
