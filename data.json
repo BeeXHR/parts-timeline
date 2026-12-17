@@ -1,7 +1,7 @@
 {
   "range": {
     "start": "2026-06-10",
-    "end": "2027-01-08"
+    "end": "2027-02-26"
   },
   "rows": [
     {
@@ -28,6 +28,36 @@
           "start": "2027-01-04",
           "end": "2027-01-08",
           "status": "open"
+        },
+        {
+          "label": "Vehicle 6",
+          "start": "2027-01-11",
+          "end": "2027-01-15",
+          "status": "open"
+        },
+        {
+          "label": "Vehicle 7",
+          "start": "2027-01-18",
+          "end": "2027-01-22",
+          "status": "open"
+        },
+        {
+          "label": "Vehicle 8",
+          "start": "2027-02-01",
+          "end": "2027-02-05",
+          "status": "open"
+        },
+        {
+          "label": "Vehicle 9",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "status": "open"
+        },
+        {
+          "label": "Vehicle 10",
+          "start": "2027-02-22",
+          "end": "2027-02-26",
+          "status": "open"
         }
       ]
     },
@@ -46,8 +76,8 @@
         },
         {
           "label": "FAI date",
-          "start": "2026-12-21",
-          "end": "2026-12-22",
+          "start": "2027-01-11",
+          "end": "2027-01-12",
           "status": "open"
         }
       ]
